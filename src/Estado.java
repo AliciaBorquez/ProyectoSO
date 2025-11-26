@@ -1,0 +1,3 @@
+public enum Estado {
+    NUEVO, LISTO, EJECUTANDO, SUSPENDIDO, TERMINADO
+}
